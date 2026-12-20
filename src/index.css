@@ -1,0 +1,334 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    --font-display: 'Fredoka', 'Baloo 2', system-ui, sans-serif;
+    --font-sans: 'Baloo 2', 'Fredoka', system-ui, sans-serif;
+  }
+
+  body {
+    font-family: var(--font-sans);
+    background-color: #FBF9F2;
+    color: #1F2A1E;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  h1, h2, h3, h4, button, .font-display {
+    font-family: var(--font-display);
+  }
+}
+
+/* =========================================================
+   Playful 3D Extruded Typography & Glossy Buttons (Kids!)
+   ========================================================= */
+.title-3d {
+  font-family: 'Fredoka', 'Baloo 2', system-ui, sans-serif;
+  font-weight: 700;
+  letter-spacing: 0.025em;
+  -webkit-text-stroke: 2.5px #14532D;
+  paint-order: stroke fill;
+  text-shadow:
+    0 3px 0 #15803D,
+    0 6px 0 #14532D,
+    0 9px 0 #0B3A1E,
+    0 15px 24px rgba(10, 35, 18, 0.45);
+}
+
+.title-3d-warm {
+  font-family: 'Fredoka', 'Baloo 2', system-ui, sans-serif;
+  font-weight: 700;
+  letter-spacing: 0.02em;
+  -webkit-text-stroke: 2.5px #7C2D12;
+  paint-order: stroke fill;
+  text-shadow:
+    0 3px 0 #C2410C,
+    0 6px 0 #9A3412,
+    0 9px 0 #5C1D07,
+    0 14px 24px rgba(40, 15, 5, 0.45);
+}
+
+.btn-3d-green {
+  font-family: 'Fredoka', 'Baloo 2', system-ui, sans-serif;
+  font-weight: 700;
+  letter-spacing: 0.03em;
+  background: linear-gradient(180deg, #4ADE80 0%, #22C55E 42%, #15803D 100%);
+  border: 4px solid #FFFFFF;
+  color: #FFFFFF;
+  text-shadow: 0 2px 0 #0B3A1E;
+  box-shadow:
+    inset 0 4px 0 rgba(255, 255, 255, 0.48),
+    0 8px 0 #0F5129,
+    0 14px 28px rgba(15, 81, 41, 0.48);
+  transition: transform 0.14s cubic-bezier(0.22, 1, 0.36, 1), box-shadow 0.14s ease;
+}
+
+.btn-3d-green:hover {
+  transform: translateY(-2px) scale(1.03);
+}
+
+.btn-3d-green:active {
+  transform: translateY(5px) scale(0.99);
+  box-shadow:
+    inset 0 3px 0 rgba(255, 255, 255, 0.4),
+    0 3px 0 #0F5129,
+    0 6px 14px rgba(15, 81, 41, 0.4);
+}
+
+.btn-3d-amber {
+  font-family: 'Fredoka', 'Baloo 2', system-ui, sans-serif;
+  font-weight: 700;
+  background: linear-gradient(180deg, #FCD34D 0%, #F59E0B 50%, #D97706 100%);
+  border: 3px solid #FFFFFF;
+  color: #FFFFFF;
+  text-shadow: 0 2px 0 #78350F;
+  box-shadow:
+    inset 0 3px 0 rgba(255, 255, 255, 0.5),
+    0 6px 0 #92400E,
+    0 10px 20px rgba(146, 64, 14, 0.35);
+  transition: transform 0.14s ease, box-shadow 0.14s ease;
+}
+
+.btn-3d-amber:hover {
+  transform: translateY(-2px) scale(1.02);
+}
+
+.btn-3d-amber:active {
+  transform: translateY(4px);
+  box-shadow:
+    inset 0 2px 0 rgba(255, 255, 255, 0.4),
+    0 2px 0 #92400E;
+}
+
+.btn-3d-yellow {
+  font-family: 'Fredoka', 'Baloo 2', system-ui, sans-serif;
+  font-weight: 700;
+  letter-spacing: 0.03em;
+  background: linear-gradient(180deg, #FEF08A 0%, #FACC15 48%, #EAB308 100%);
+  border: 3px solid #FFFFFF;
+  color: #451A03;
+  text-shadow: 0 1px 0 rgba(255, 255, 255, 0.75);
+  box-shadow:
+    inset 0 3px 0 rgba(255, 255, 255, 0.72),
+    0 6px 0 #B45309,
+    0 0 22px 6px rgba(250, 204, 21, 0.58);
+  transition: transform 0.14s cubic-bezier(0.22, 1, 0.36, 1), box-shadow 0.14s ease;
+}
+
+.btn-3d-yellow:hover {
+  transform: translateY(-2px) scale(1.05);
+}
+
+.btn-3d-yellow:active {
+  transform: translateY(4px) scale(0.98);
+  box-shadow:
+    inset 0 2px 0 rgba(255, 255, 255, 0.6),
+    0 2px 0 #B45309,
+    0 0 14px 3px rgba(250, 204, 21, 0.45);
+}
+
+@keyframes glow-yellow {
+  0%, 100% {
+    transform: scale(1);
+    box-shadow:
+      inset 0 3px 0 rgba(255, 255, 255, 0.72),
+      0 6px 0 #B45309,
+      0 0 18px 4px rgba(250, 204, 21, 0.55);
+  }
+  50% {
+    transform: scale(1.045);
+    box-shadow:
+      inset 0 3px 0 rgba(255, 255, 255, 0.82),
+      0 6px 0 #B45309,
+      0 0 32px 12px rgba(253, 224, 71, 0.78);
+  }
+}
+
+.animate-glow-yellow {
+  animation: glow-yellow 2.0s ease-in-out infinite;
+}
+
+.pill-3d-green {
+  font-family: 'Fredoka', 'Baloo 2', system-ui, sans-serif;
+  font-weight: 700;
+  background: linear-gradient(180deg, #22C55E 0%, #15803D 100%);
+  border: 3px solid #FFFFFF;
+  color: #FFFFFF;
+  text-shadow: 0 2px 0 #0B3A1E;
+  box-shadow: 0 5px 0 #0B3A1E, 0 10px 20px rgba(15, 23, 42, 0.25);
+}
+
+/* =========================================================
+   Lively Ambient & Animal Animations
+   ========================================================= */
+@keyframes gentle-float {
+  0%, 100% { transform: translateY(0px); }
+  50% { transform: translateY(-7px); }
+}
+
+@keyframes zoo-bob-3d {
+  0%, 100% { transform: translateY(0px) rotate(-1.2deg); }
+  50% { transform: translateY(-8px) rotate(1.2deg); }
+}
+
+@keyframes soft-shake {
+  0%, 100% { transform: translateX(0); }
+  20% { transform: translateX(-6px); }
+  40% { transform: translateX(6px); }
+  60% { transform: translateX(-4px); }
+  80% { transform: translateX(4px); }
+}
+
+@keyframes pop-in {
+  0% { opacity: 0; transform: scale(0.9); }
+  100% { opacity: 1; transform: scale(1); }
+}
+
+@keyframes glow-cta {
+  0%, 100% {
+    transform: scale(1);
+    box-shadow:
+      inset 0 4px 0 rgba(255, 255, 255, 0.48),
+      0 8px 0 #0F5129,
+      0 0 0 0 rgba(74, 222, 128, 0.6);
+  }
+  50% {
+    transform: scale(1.04);
+    box-shadow:
+      inset 0 4px 0 rgba(255, 255, 255, 0.55),
+      0 8px 0 #0F5129,
+      0 0 30px 10px rgba(134, 239, 172, 0.5);
+  }
+}
+
+@keyframes zzz-drift {
+  0% { opacity: 0; transform: translate(0, 0) scale(0.75) rotate(-8deg); }
+  25% { opacity: 1; }
+  80% { opacity: 0.9; }
+  100% { opacity: 0; transform: translate(18px, -42px) scale(1.22) rotate(12deg); }
+}
+
+@keyframes water-spray {
+  0% { opacity: 0; transform: translate(0, 0) scale(0.5); }
+  22% { opacity: 0.95; }
+  100% { opacity: 0; transform: translate(var(--tx, -28px), var(--ty, 36px)) scale(1.1); }
+}
+
+@keyframes leaf-nibble {
+  0% { opacity: 0; transform: translate(0, -16px) rotate(0deg); }
+  25% { opacity: 0.95; }
+  100% { opacity: 0; transform: translate(var(--lx, 12px), 26px) rotate(140deg); }
+}
+
+@keyframes dust-step {
+  0% { opacity: 0; transform: translate(0, 0) scale(0.45); }
+  30% { opacity: 0.72; }
+  100% { opacity: 0; transform: translate(var(--dx, -16px), -12px) scale(1.4); }
+}
+
+@keyframes key-ghost {
+  0%, 100% { opacity: 0; transform: translateY(6px) scale(0.8) rotate(-14deg); }
+  30%, 55% { opacity: 1; transform: translateY(-6px) scale(1.12) rotate(8deg); }
+  85% { opacity: 0; transform: translateY(-16px) scale(0.7) rotate(20deg); }
+}
+
+.animate-gentle-float {
+  animation: gentle-float 3.0s ease-in-out infinite;
+}
+
+.animate-zoo-bob {
+  animation: zoo-bob-3d 2.8s ease-in-out infinite;
+}
+
+.animate-soft-shake {
+  animation: soft-shake 0.35s ease-in-out;
+}
+
+.animate-pop-in {
+  animation: pop-in 0.25s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
+
+.animate-glow-cta {
+  animation: glow-cta 2.2s ease-in-out infinite;
+}
+
+.animate-zzz {
+  animation: zzz-drift 2.8s ease-in-out infinite;
+}
+
+.animate-water-spray {
+  animation: water-spray 1.5s ease-out infinite;
+}
+
+.animate-leaf-nibble {
+  animation: leaf-nibble 2.4s ease-in-out infinite;
+}
+
+.animate-dust-step {
+  animation: dust-step 1.8s ease-out infinite;
+}
+
+@keyframes leaf-sway {
+  0%, 100% { transform: rotate(-2.5deg) translateY(0px); }
+  50% { transform: rotate(3deg) translateY(2px); }
+}
+
+@keyframes butterfly-left {
+  0% { transform: translate(0px, 0px) rotate(6deg); }
+  25% { transform: translate(42px, -18px) rotate(-4deg); }
+  50% { transform: translate(78px, 6px) rotate(8deg); }
+  75% { transform: translate(34px, 16px) rotate(-6deg); }
+  100% { transform: translate(0px, 0px) rotate(6deg); }
+}
+
+@keyframes butterfly-right {
+  0% { transform: translate(0px, 0px) rotate(-8deg); }
+  30% { transform: translate(-48px, -16px) rotate(5deg); }
+  60% { transform: translate(-74px, 10px) rotate(-6deg); }
+  85% { transform: translate(-28px, 18px) rotate(4deg); }
+  100% { transform: translate(0px, 0px) rotate(-8deg); }
+}
+
+@keyframes wing-flap {
+  0%, 100% { transform: scaleX(1); }
+  50% { transform: scaleX(0.32); }
+}
+
+.animate-leaf-sway {
+  animation: leaf-sway 4.4s ease-in-out infinite;
+}
+
+.animate-butterfly-left {
+  animation: butterfly-left 9.5s ease-in-out infinite;
+}
+
+.animate-butterfly-right {
+  animation: butterfly-right 11s ease-in-out infinite;
+}
+
+.animate-wing-flap {
+  animation: wing-flap 0.24s ease-in-out infinite;
+}
+
+.animate-key-ghost {
+  animation: key-ghost 3.8s ease-in-out infinite;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .animate-gentle-float,
+  .animate-zoo-bob,
+  .animate-soft-shake,
+  .animate-pop-in,
+  .animate-glow-cta,
+  .animate-zzz,
+  .animate-water-spray,
+  .animate-leaf-nibble,
+  .animate-dust-step,
+  .animate-leaf-sway,
+  .animate-butterfly-left,
+  .animate-butterfly-right,
+  .animate-wing-flap,
+  .animate-key-ghost {
+    animation: none;
+  }
+}

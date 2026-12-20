@@ -1,0 +1,8 @@
+{
+  "name": "Remix Pengembaraan di Zoo",
+  "description": "Kit media pembelajaran interaktif mengenal perkataan haiwan bagi kanak-kanak berumur 5 tahun bertemakan pengembaraan di zoo.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
